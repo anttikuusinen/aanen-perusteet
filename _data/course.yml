@@ -1,3 +1,3 @@
 title: Äänen perusteet
 description:  
-modules: ["johdanto","setup", "content", "customize"]
+modules: ["johdanto","äänen synty", "äänen eteneminen", "äänen havaitseminen"]
