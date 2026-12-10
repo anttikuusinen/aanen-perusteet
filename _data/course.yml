@@ -1,3 +1,3 @@
 title: Äänen perusteet
 description:  
-modules: ["setup", "content", "customize"]
+modules: ["johdanto","setup", "content", "customize"]
